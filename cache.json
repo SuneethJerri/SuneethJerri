@@ -1,20 +1,25 @@
 {
   "stats": {
-    "uptime": "5 years, 9 months, 10 days",
-    "repos": "8",
+    "uptime": "5 years, 9 months, 11 days",
+    "repos": "9",
     "contributed": "0",
     "stars": "4",
-    "commits": "258",
+    "commits": "278",
     "followers": "4",
-    "loc": "53,738",
-    "added": "64,599",
-    "deleted": "10,861"
+    "loc": "54,063",
+    "added": "65,132",
+    "deleted": "11,069"
   },
   "repos": {
     "SuneethJerri/Object-Detection-and-Tracking-using-UAV": {
       "head": "8992e1f4cbe5898e61a8e8f479fcd632e7f10e61",
       "added": 10573,
       "deleted": 4
+    },
+    "SuneethJerri/SuneethJerri.github.io": {
+      "head": "5bc32d2078fe067d3746783a436c3a8441729e78",
+      "added": 533,
+      "deleted": 208
     },
     "SuneethJerri/wot-energy-gateway": {
       "head": "ade5ba8d29e5fbba990089652869a22f8eced757",
@@ -32,7 +37,7 @@
       "deleted": 1
     },
     "SuneethJerri/SuneethJerri": {
-      "head": "3aeeaf69d4e1422f24936a8194d4c672423e7625",
+      "head": "227f3560839612535eab391b6c933491a5bda171",
       "added": 915,
       "deleted": 204
     },
